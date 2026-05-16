@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.EventDetailPage"
+             Title="Etkinlik Detayı"
+             BackgroundColor="#1a1a2e">
+
+	<ScrollView>
+		<VerticalStackLayout Spacing="15" Padding="20">
+
+			<Label x:Name="TitleLabel"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#e94560"/>
+
+			<Frame BackgroundColor="#16213e" BorderColor="Transparent" CornerRadius="10" Padding="20">
+				<VerticalStackLayout Spacing="12">
+
+					<Label Text="📝 Açıklama" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="DescriptionLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="📍 Konum" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="LocationLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="🏷️ Tür" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="TypeLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="📅 Tarih ve Saat" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="DateTimeLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="👥 Kapasite" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="CapacityLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="💰 Bilet Fiyatı" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="PriceLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="📊 Durum" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="StatusLabel" TextColor="White" FontSize="15"/>
+
+					<BoxView HeightRequest="1" Color="#333"/>
+
+					<Label Text="🕐 Oluşturulma" TextColor="#a1a1b5" FontAttributes="Bold"/>
+					<Label x:Name="CreatedAtLabel" TextColor="White" FontSize="13"/>
+
+					<Label x:Name="UpdatedAtLabel" TextColor="#a1a1b5" FontSize="13" IsVisible="False"/>
+
+				</VerticalStackLayout>
+			</Frame>
+
+			<Button Text="🎟️ Bilet Satın Al"
+                    BackgroundColor="#e94560"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="50"
+                    Clicked="OnBuyTicketClicked"/>
+
+			<Button Text="← Geri Dön"
+                    BackgroundColor="Transparent"
+                    TextColor="#a1a1b5"
+                    Clicked="OnBackClicked"/>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

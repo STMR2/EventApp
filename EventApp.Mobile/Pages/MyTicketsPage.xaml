@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.MyTicketsPage"
+             Title="Biletlerim"
+             BackgroundColor="#1a1a2e">
+
+	<Grid RowDefinitions="Auto,*" Padding="15">
+
+		<Label Text="🎟️ Biletlerim"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#e94560"
+               Grid.Row="0"
+               Margin="0,10"/>
+
+		<CollectionView x:Name="TicketsCollectionView" Grid.Row="1">
+			<CollectionView.EmptyView>
+				<VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+					<Label Text="🎫"
+                           FontSize="50"
+                           HorizontalOptions="Center"/>
+					<Label Text="Henüz biletiniz bulunmuyor."
+                           TextColor="#a1a1b5"
+                           FontSize="16"
+                           HorizontalOptions="Center"/>
+				</VerticalStackLayout>
+			</CollectionView.EmptyView>
+			<CollectionView.ItemTemplate>
+				<DataTemplate>
+					<Frame BackgroundColor="#16213e" BorderColor="#0f3460" CornerRadius="10" Padding="15" Margin="0,5">
+						<Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto">
+
+							<Label Text="{Binding EventId, StringFormat='Etkinlik #{0}'}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="White"
+                                   Grid.Row="0" Grid.Column="0"/>
+
+							<Label Text="{Binding TotalPrice, StringFormat='₺{0:F2}'}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#e94560"
+                                   Grid.Row="0" Grid.Column="1"/>
+
+							<Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
+                                   TextColor="#a1a1b5" FontSize="13">
+								<Label.FormattedText>
+									<FormattedString>
+										<Span Text="🎫 Adet: "/>
+										<Span Text="{Binding Quantity}"/>
+									</FormattedString>
+								</Label.FormattedText>
+							</Label>
+
+							<Label Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                                   TextColor="#a1a1b5" FontSize="13">
+								<Label.FormattedText>
+									<FormattedString>
+										<Span Text="📅 Satın alma: "/>
+										<Span Text="{Binding PurchasedAt, StringFormat='{0:dd.MM.yyyy HH:mm}'}"/>
+									</FormattedString>
+								</Label.FormattedText>
+							</Label>
+
+						</Grid>
+					</Frame>
+				</DataTemplate>
+			</CollectionView.ItemTemplate>
+		</CollectionView>
+
+		<Button Text="← Ana Menü"
+                BackgroundColor="#e94560"
+                TextColor="White"
+                CornerRadius="8"
+                Grid.Row="1"
+                VerticalOptions="End"
+                HorizontalOptions="End"
+                Margin="0,0,10,10"
+                Clicked="OnBackClicked"/>
+
+	</Grid>
+</ContentPage>

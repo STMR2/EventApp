@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.EventEditPage"
+             Title="Etkinlik Düzenle"
+             BackgroundColor="#1a1a2e">
+
+	<ScrollView>
+		<VerticalStackLayout Spacing="15" Padding="20">
+
+			<Label Text="✏️ Etkinlik Düzenle"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#e94560"/>
+
+			<Frame BackgroundColor="#16213e" BorderColor="Transparent" CornerRadius="10" Padding="20">
+				<VerticalStackLayout Spacing="12">
+
+					<Label Text="Etkinlik Adı" TextColor="White"/>
+					<Entry x:Name="TitleEntry"
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"
+                           MaxLength="100"/>
+
+					<Label Text="Açıklama" TextColor="White"/>
+					<Editor x:Name="DescriptionEditor"
+                            PlaceholderColor="#555"
+                            TextColor="White"
+                            BackgroundColor="#0f3460"
+                            HeightRequest="100"
+                            MaxLength="500"/>
+
+					<Label Text="Konum" TextColor="White"/>
+					<Entry x:Name="LocationEntry"
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Etkinlik Türü" TextColor="White"/>
+					<Picker x:Name="EventTypePicker"
+                            TitleColor="#555"
+                            TextColor="White"
+                            BackgroundColor="#0f3460">
+						<Picker.ItemsSource>
+							<x:Array Type="{x:Type x:String}">
+								<x:String>Konser</x:String>
+								<x:String>Konferans</x:String>
+								<x:String>Spor</x:String>
+								<x:String>Tiyatro</x:String>
+								<x:String>Festival</x:String>
+								<x:String>Diğer</x:String>
+							</x:Array>
+						</Picker.ItemsSource>
+					</Picker>
+
+					<Label Text="Tarih" TextColor="White"/>
+					<DatePicker x:Name="EventDatePicker"
+                                TextColor="White"
+                                BackgroundColor="#0f3460"/>
+
+					<Label Text="Saat" TextColor="White"/>
+					<TimePicker x:Name="EventTimePicker"
+                                TextColor="White"
+                                BackgroundColor="#0f3460"/>
+
+					<Label Text="Kapasite" TextColor="White"/>
+					<Entry x:Name="CapacityEntry"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Bilet Fiyatı (₺)" TextColor="White"/>
+					<Entry x:Name="PriceEntry"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label x:Name="ErrorLabel"
+                           TextColor="#e94560"
+                           IsVisible="False"
+                           FontSize="13"/>
+
+					<Button Text="Güncelle"
+                            BackgroundColor="#e94560"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="8"
+                            Clicked="OnUpdateClicked"/>
+
+					<Button Text="← Geri Dön"
+                            BackgroundColor="Transparent"
+                            TextColor="#a1a1b5"
+                            Clicked="OnBackClicked"/>
+
+				</VerticalStackLayout>
+			</Frame>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

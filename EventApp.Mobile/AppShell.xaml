@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:pages="clr-namespace:EventApp.Mobile.Pages"
+       x:Class="EventApp.Mobile.AppShell"
+       Shell.FlyoutBehavior="Disabled"
+       Shell.NavBarIsVisible="True">
+
+	<ShellContent x:Name="LoginRoute"
+                  Route="LoginPage"
+                  ContentTemplate="{DataTemplate pages:LoginPage}"/>
+
+	<ShellContent Route="RegisterPage"
+                  ContentTemplate="{DataTemplate pages:RegisterPage}"/>
+
+	<ShellContent Route="ChangePasswordPage"
+                  ContentTemplate="{DataTemplate pages:ChangePasswordPage}"/>
+
+	<ShellContent Route="MainMenuPage"
+                  ContentTemplate="{DataTemplate pages:MainMenuPage}"/>
+
+	<ShellContent Route="EventListPage"
+                  ContentTemplate="{DataTemplate pages:EventListPage}"/>
+
+	<ShellContent Route="EventCreatePage"
+                  ContentTemplate="{DataTemplate pages:EventCreatePage}"/>
+
+	<ShellContent Route="EventEditPage"
+                  ContentTemplate="{DataTemplate pages:EventEditPage}"/>
+
+	<ShellContent Route="EventDetailPage"
+                  ContentTemplate="{DataTemplate pages:EventDetailPage}"/>
+
+	<ShellContent Route="TicketPurchasePage"
+                  ContentTemplate="{DataTemplate pages:TicketPurchasePage}"/>
+
+	<ShellContent Route="MyTicketsPage"
+                  ContentTemplate="{DataTemplate pages:MyTicketsPage}"/>
+
+</Shell>

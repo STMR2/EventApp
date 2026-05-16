@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.EventListPage"
+             Title="Etkinlikler"
+             BackgroundColor="#1a1a2e">
+
+	<Grid RowDefinitions="Auto,*" Padding="15">
+
+		<!-- Filtre Alanı -->
+		<Frame Grid.Row="0" BackgroundColor="#16213e" BorderColor="Transparent" CornerRadius="10" Padding="10" Margin="0,0,0,10">
+			<VerticalStackLayout Spacing="10">
+
+				<SearchBar x:Name="SearchBar"
+                           Placeholder="Etkinlik ara..."
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"
+                           SearchButtonPressed="OnSearchClicked"/>
+
+				<HorizontalStackLayout Spacing="10">
+					<Label Text="Tür:" TextColor="White" VerticalOptions="Center"/>
+					<Picker x:Name="TypePicker"
+                            Title="Tür Seçin"
+                            TitleColor="#555"
+                            TextColor="White"
+                            BackgroundColor="#0f3460"
+                            WidthRequest="150"
+                            SelectedIndexChanged="OnFilterChanged">
+						<Picker.ItemsSource>
+							<x:Array Type="{x:Type x:String}">
+								<x:String>Tümü</x:String>
+								<x:String>Konser</x:String>
+								<x:String>Konferans</x:String>
+								<x:String>Spor</x:String>
+								<x:String>Tiyatro</x:String>
+								<x:String>Festival</x:String>
+								<x:String>Diğer</x:String>
+							</x:Array>
+						</Picker.ItemsSource>
+					</Picker>
+				</HorizontalStackLayout>
+
+				<HorizontalStackLayout Spacing="10">
+					<Label Text="Tarih:" TextColor="White" VerticalOptions="Center"/>
+					<DatePicker x:Name="FilterDatePicker"
+                                TextColor="White"
+                                BackgroundColor="#0f3460"
+                                DateSelected="OnFilterChanged"/>
+					<CheckBox x:Name="DateFilterCheckBox"
+                              Color="#e94560"
+                              CheckedChanged="OnFilterChanged"/>
+					<Label Text="Tarihe göre filtrele" TextColor="#a1a1b5" VerticalOptions="Center"/>
+				</HorizontalStackLayout>
+
+			</VerticalStackLayout>
+		</Frame>
+
+		<!-- Etkinlik Listesi -->
+		<CollectionView x:Name="EventsCollectionView" Grid.Row="1">
+			<CollectionView.EmptyView>
+				<Label Text="Henüz etkinlik bulunamadı."
+                       TextColor="#a1a1b5"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       FontSize="16"/>
+			</CollectionView.EmptyView>
+			<CollectionView.ItemTemplate>
+				<DataTemplate>
+					<Frame BackgroundColor="#16213e" BorderColor="#0f3460" CornerRadius="10" Padding="15" Margin="0,5">
+						<Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto,Auto">
+
+							<Label Text="{Binding Title}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="White"
+                                   Grid.Row="0" Grid.Column="0"/>
+
+							<Label Text="{Binding TicketPrice, StringFormat='₺{0:F2}'}"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   TextColor="#e94560"
+                                   Grid.Row="0" Grid.Column="1"
+                                   VerticalOptions="Center"/>
+
+							<Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
+                                   TextColor="#a1a1b5" FontSize="13">
+								<Label.FormattedText>
+									<FormattedString>
+										<Span Text="📍 "/>
+										<Span Text="{Binding Location}"/>
+										<Span Text="  |  🏷️ "/>
+										<Span Text="{Binding EventType}"/>
+									</FormattedString>
+								</Label.FormattedText>
+							</Label>
+
+							<Label Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                                   TextColor="#a1a1b5" FontSize="13">
+								<Label.FormattedText>
+									<FormattedString>
+										<Span Text="📅 "/>
+										<Span Text="{Binding EventDate, StringFormat='{0:dd.MM.yyyy}'}"/>
+										<Span Text="  |  👥 Kapasite: "/>
+										<Span Text="{Binding Capacity}"/>
+									</FormattedString>
+								</Label.FormattedText>
+							</Label>
+
+							<HorizontalStackLayout Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" Spacing="10" Margin="0,8,0,0">
+								<Button Text="Detay"
+                                        BackgroundColor="#0f3460"
+                                        TextColor="White"
+                                        CornerRadius="5"
+                                        HeightRequest="35"
+                                        FontSize="12"
+                                        CommandParameter="{Binding Id}"
+                                        Clicked="OnDetailClicked"/>
+								<Button Text="Düzenle"
+                                        BackgroundColor="#e94560"
+                                        TextColor="White"
+                                        CornerRadius="5"
+                                        HeightRequest="35"
+                                        FontSize="12"
+                                        CommandParameter="{Binding Id}"
+                                        Clicked="OnEditClicked"/>
+								<Button Text="Sil"
+                                        BackgroundColor="#c0392b"
+                                        TextColor="White"
+                                        CornerRadius="5"
+                                        HeightRequest="35"
+                                        FontSize="12"
+                                        CommandParameter="{Binding Id}"
+                                        Clicked="OnDeleteClicked"/>
+							</HorizontalStackLayout>
+
+						</Grid>
+					</Frame>
+				</DataTemplate>
+			</CollectionView.ItemTemplate>
+		</CollectionView>
+
+		<!-- Geri Dön Butonu -->
+		<Button Text="← Ana Menü"
+                BackgroundColor="#e94560"
+                TextColor="White"
+                CornerRadius="8"
+                Grid.Row="1"
+                VerticalOptions="End"
+                HorizontalOptions="End"
+                Margin="0,0,10,10"
+                Clicked="OnBackClicked"/>
+
+	</Grid>
+</ContentPage>

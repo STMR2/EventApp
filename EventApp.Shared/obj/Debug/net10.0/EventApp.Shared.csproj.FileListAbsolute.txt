@@ -1,0 +1,11 @@
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\bin\Debug\net10.0\EventApp.Shared.deps.json
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\bin\Debug\net10.0\EventApp.Shared.dll
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\bin\Debug\net10.0\EventApp.Shared.pdb
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.AssemblyInfoInputs.cache
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.AssemblyInfo.cs
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.dll
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\refint\EventApp.Shared.dll
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\EventApp.Shared.pdb
+C:\Users\Enes\Desktop\EventApp\EventApp.Shared\obj\Debug\net10.0\ref\EventApp.Shared.dll

@@ -1,0 +1,581 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Enes\\Desktop\\EventApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\ChangePasswordPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventCreatePage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventDetailPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventEditPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventEditPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventListPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\EventListPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\LoginPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\LoginPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\MainMenuPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\MyTicketsPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\RegisterPage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\RegisterPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\TicketPurchasePage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\AppShell.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\AppShell.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\MauiProgram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\MauiProgram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\EventService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\EventService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\TicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\TicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ IEventService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\ IEventService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ITicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\ITicketService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Mobile\\Services\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\LoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Shared\\Models\\LoginDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Shared\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Shared\\Models\\Event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Shared\\Models\\Participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EventApp.Shared\\Models\\Ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventEditPage.xaml.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:15:03.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EventListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventListPage.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:12:36.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventCreatePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventCreatePage.xaml.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAcwFkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:13:55.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventEditPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventEditPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventEditPage.xaml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwCIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:14:56.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventCreatePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventCreatePage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventCreatePage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventCreatePage.xaml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:12:52.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\MauiProgram.cs",
+              "RelativeToolTip": "EventApp.Mobile\\MauiProgram.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:19:16.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\AppShell.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\AppShell.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:18:52.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MyTicketsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\MyTicketsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:18:02.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyTicketsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\MyTicketsPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MyTicketsPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\MyTicketsPage.xaml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwE0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:17:56.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TicketPurchasePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\TicketPurchasePage.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:17:00.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TicketPurchasePage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\TicketPurchasePage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\TicketPurchasePage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\TicketPurchasePage.xaml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwEkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:16:55.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventDetailPage.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCgAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:15:52.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventDetailPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventDetailPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventDetailPage.xaml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwD8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:15:46.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\EventListPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\EventListPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\EventListPage.xaml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwI8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:12:23.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainMenuPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\MainMenuPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:11:21.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainMenuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\MainMenuPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\MainMenuPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\MainMenuPage.xaml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwDgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:11:16.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangePasswordPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\ChangePasswordPage.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:10:24.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChangePasswordPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\ChangePasswordPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\ChangePasswordPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\ChangePasswordPage.xaml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwDAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:10:19.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\RegisterPage.xaml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwEAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:09:44.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:08:22.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\LoginPage.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwDYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T11:08:24.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Pages\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Pages\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Pages\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:09:49.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\TicketService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\TicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:03:35.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\UserService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:03:21.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\EventService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\EventService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:03:07.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ITicketService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\ITicketService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ITicketService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\ITicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:02:24.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\IUserService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:02:09.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": " IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ IEventService.cs",
+              "RelativeDocumentMoniker": "EventApp.Mobile\\Services\\ IEventService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Mobile\\Services\\ IEventService.cs",
+              "RelativeToolTip": "EventApp.Mobile\\Services\\ IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T11:01:42.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\LoginDto.cs",
+              "RelativeDocumentMoniker": "EventApp.Shared\\Models\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\LoginDto.cs",
+              "RelativeToolTip": "EventApp.Shared\\Models\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:56:17.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "EventApp.Shared\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Ticket.cs",
+              "RelativeToolTip": "EventApp.Shared\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:55:26.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Participant.cs",
+              "RelativeDocumentMoniker": "EventApp.Shared\\Models\\Participant.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Participant.cs",
+              "RelativeToolTip": "EventApp.Shared\\Models\\Participant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:55:06.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "EventApp.Shared\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\Event.cs",
+              "RelativeToolTip": "EventApp.Shared\\Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:54:44.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EventApp.Shared\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\EventApp\\EventApp.Shared\\Models\\User.cs",
+              "RelativeToolTip": "EventApp.Shared\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:54:00.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

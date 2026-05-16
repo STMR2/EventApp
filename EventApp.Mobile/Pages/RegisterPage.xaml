@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.RegisterPage"
+             Title="Kayıt Ol"
+             BackgroundColor="#1a1a2e">
+
+	<ScrollView>
+		<VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+			<Label Text="🎫 Kayıt Ol"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#e94560"/>
+
+			<Frame BackgroundColor="#16213e" BorderColor="Transparent" CornerRadius="10" Padding="20">
+				<VerticalStackLayout Spacing="15">
+
+					<Label Text="Ad Soyad" TextColor="White"/>
+					<Entry x:Name="FullNameEntry"
+                           Placeholder="Adınız Soyadınız"
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"
+                           MaxLength="50"/>
+
+					<Label Text="E-posta" TextColor="White"/>
+					<Entry x:Name="EmailEntry"
+                           Placeholder="ornek@mail.com"
+                           PlaceholderColor="#555"
+                           Keyboard="Email"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Şifre" TextColor="White"/>
+					<Entry x:Name="PasswordEntry"
+                           Placeholder="En az 6 karakter"
+                           PlaceholderColor="#555"
+                           IsPassword="True"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Şifre Tekrar" TextColor="White"/>
+					<Entry x:Name="PasswordConfirmEntry"
+                           Placeholder="Şifrenizi tekrar girin"
+                           PlaceholderColor="#555"
+                           IsPassword="True"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label x:Name="ErrorLabel"
+                           TextColor="#e94560"
+                           IsVisible="False"
+                           FontSize="13"/>
+
+					<Button Text="Kayıt Ol"
+                            BackgroundColor="#e94560"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="8"
+                            Clicked="OnRegisterClicked"/>
+
+					<Button Text="Zaten hesabınız var mı? Giriş yapın"
+                            BackgroundColor="Transparent"
+                            TextColor="#a1a1b5"
+                            Clicked="OnBackToLoginClicked"/>
+
+				</VerticalStackLayout>
+			</Frame>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

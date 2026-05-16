@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="EventApp.Mobile" mvid="1d68e88e0c05420aadfc7dbabe2b56a1">
+  <java-to-managed>
+    <entry java-name="crc641372758997b8fba9/MainActivity" managed-name="EventApp.Mobile.MainActivity, EventApp.Mobile" managed-type-token-id="33554441" />
+    <entry java-name="crc641372758997b8fba9/MainApplication" managed-name="EventApp.Mobile.MainApplication, EventApp.Mobile" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc641372758997b8fba9/MainActivity" managed-name="EventApp.Mobile.MainActivity, EventApp.Mobile" managed-type-token-id="33554441" />
+    <entry java-name="crc641372758997b8fba9/MainApplication" managed-name="EventApp.Mobile.MainApplication, EventApp.Mobile" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

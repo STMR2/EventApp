@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.MainMenuPage"
+             Title="Ana Menü"
+             BackgroundColor="#1a1a2e">
+
+	<ScrollView>
+		<VerticalStackLayout Spacing="15" Padding="30" VerticalOptions="Center">
+
+			<Label Text="🎫 EventApp"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#e94560"/>
+
+			<Label x:Name="WelcomeLabel"
+                   Text="Hoş geldiniz!"
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="#a1a1b5"/>
+
+			<BoxView HeightRequest="1" Color="#333" Margin="0,10"/>
+
+			<Button Text="📋 Etkinlikleri Görüntüle"
+                    BackgroundColor="#0f3460"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    Clicked="OnEventListClicked"/>
+
+			<Button Text="➕ Yeni Etkinlik Oluştur"
+                    BackgroundColor="#0f3460"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    Clicked="OnCreateEventClicked"/>
+
+			<Button Text="🎟️ Biletlerim"
+                    BackgroundColor="#0f3460"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    Clicked="OnMyTicketsClicked"/>
+
+			<Button Text="🔒 Şifre Değiştir"
+                    BackgroundColor="#0f3460"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    Clicked="OnChangePasswordClicked"/>
+
+			<BoxView HeightRequest="1" Color="#333" Margin="0,10"/>
+
+			<Button Text="🚪 Çıkış Yap"
+                    BackgroundColor="#e94560"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    Clicked="OnLogoutClicked"/>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

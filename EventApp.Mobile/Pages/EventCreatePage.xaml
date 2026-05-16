@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventApp.Mobile.Pages.EventCreatePage"
+             Title="Etkinlik Oluştur"
+             BackgroundColor="#1a1a2e">
+
+	<ScrollView>
+		<VerticalStackLayout Spacing="15" Padding="20">
+
+			<Label Text="➕ Yeni Etkinlik"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#e94560"/>
+
+			<Frame BackgroundColor="#16213e" BorderColor="Transparent" CornerRadius="10" Padding="20">
+				<VerticalStackLayout Spacing="12">
+
+					<Label Text="Etkinlik Adı" TextColor="White"/>
+					<Entry x:Name="TitleEntry"
+                           Placeholder="Etkinlik adını girin"
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"
+                           MaxLength="100"/>
+
+					<Label Text="Açıklama" TextColor="White"/>
+					<Editor x:Name="DescriptionEditor"
+                            Placeholder="Etkinlik açıklaması"
+                            PlaceholderColor="#555"
+                            TextColor="White"
+                            BackgroundColor="#0f3460"
+                            HeightRequest="100"
+                            MaxLength="500"/>
+
+					<Label Text="Konum" TextColor="White"/>
+					<Entry x:Name="LocationEntry"
+                           Placeholder="Etkinlik konumu"
+                           PlaceholderColor="#555"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Etkinlik Türü" TextColor="White"/>
+					<Picker x:Name="EventTypePicker"
+                            Title="Tür Seçin"
+                            TitleColor="#555"
+                            TextColor="White"
+                            BackgroundColor="#0f3460">
+						<Picker.ItemsSource>
+							<x:Array Type="{x:Type x:String}">
+								<x:String>Konser</x:String>
+								<x:String>Konferans</x:String>
+								<x:String>Spor</x:String>
+								<x:String>Tiyatro</x:String>
+								<x:String>Festival</x:String>
+								<x:String>Diğer</x:String>
+							</x:Array>
+						</Picker.ItemsSource>
+					</Picker>
+
+					<Label Text="Tarih" TextColor="White"/>
+					<DatePicker x:Name="EventDatePicker"
+                                TextColor="White"
+                                BackgroundColor="#0f3460"/>
+					
+					<Label Text="Saat" TextColor="White"/>
+					<TimePicker x:Name="EventTimePicker"
+                                TextColor="White"
+                                BackgroundColor="#0f3460"/>
+
+					<Label Text="Kapasite" TextColor="White"/>
+					<Entry x:Name="CapacityEntry"
+                           Placeholder="Maksimum katılımcı sayısı"
+                           PlaceholderColor="#555"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           BackgroundColor="#0f3460"/>
+
+					<Label Text="Bilet Tipi" TextColor="White" FontAttributes="Bold"/>
+					<HorizontalStackLayout Spacing="15">
+						<RadioButton x:Name="FreeRadio"
+                                     Content="Ücretsiz"
+                                     TextColor="White"
+                                     IsChecked="True"
+                                     GroupName="TicketType"
+                                     CheckedChanged="OnTicketTypeChanged"/>
+						<RadioButton x:Name="PaidRadio"
+                                     Content="Ücretli"
+                                     TextColor="White"
+                                     GroupName="TicketType"
+                                     CheckedChanged="OnTicketTypeChanged"/>
+					</HorizontalStackLayout>
+
+					<VerticalStackLayout x:Name="PriceSection" IsVisible="False">
+						<Label Text="Bilet Fiyatı (₺)" TextColor="White"/>
+						<Entry x:Name="PriceEntry"
+                               Placeholder="0.00"
+                               PlaceholderColor="#555"
+                               Keyboard="Numeric"
+                               TextColor="White"
+                               BackgroundColor="#0f3460"/>
+					</VerticalStackLayout>
+
+					<Label x:Name="ErrorLabel"
+                           TextColor="#e94560"
+                           IsVisible="False"
+                           FontSize="13"/>
+
+					<Button Text="Etkinliği Oluştur"
+                            BackgroundColor="#e94560"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="8"
+                            Clicked="OnCreateClicked"/>
+
+					<Button Text="← Geri Dön"
+                            BackgroundColor="Transparent"
+                            TextColor="#a1a1b5"
+                            Clicked="OnBackClicked"/>
+
+				</VerticalStackLayout>
+			</Frame>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

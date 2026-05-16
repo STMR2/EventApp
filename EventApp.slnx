@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EventApp.API/EventApp.API.csproj" />
+  <Project Path="EventApp.Mobile/EventApp.Mobile.csproj" />
+  <Project Path="EventApp.Shared/EventApp.Shared.csproj" />
+</Solution>
